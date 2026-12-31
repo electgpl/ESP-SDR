@@ -108,7 +108,7 @@ A large firmware does not fit this scheme: in the 23-app
   emit a short tone, as in any Wi-Fi start. Transmitting through the raw I/Q path would take the
   module outside the modes it was certified for; this project does not do it.
 
-## This is not new technology
+## This technology?
 
 Part of the use of this technology was known before 2020 (in my case) when electromagnetic compatibility 
 tests were performed on custom ESP32s without WROOM, where FCC certification was required. 
